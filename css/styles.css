@@ -619,3 +619,7 @@ html.dark .sidebar.appbar{background:rgba(21,29,47,.92);border-color:rgba(39,50,
 
 /* Keep Instant View logo colors intact in dark mode */
 html.dark .brand img,html.dark .mobile-header img,html.dark .auth-logo{filter:none!important}
+
+.demo-ribbon{margin:10px 0 16px;padding:7px 12px;border-radius:999px;background:rgba(108,92,231,.12);color:#4b3fc4;font-size:12.5px;font-weight:600;text-align:center}
+.switch-line{text-align:center;margin:14px 0 6px;font-size:14px}.switch-line a{font-weight:700}
+.auth-footer a{color:inherit;margin:0 8px;text-decoration:underline}

@@ -705,24 +705,23 @@
           <div class="phone-bar"></div>
           <div class="mock-story-row"><i></i><i></i><i></i><i></i></div>
           <div class="mock-post"><img src="images/posts/post-coffee.jpg" alt="Instant View stream preview"></div>
-          <div class="mock-actions">♡ ◯ ✈︎ <span>⌑</span></div>
+          
         </div>
       </section>
       <section class="auth-column">
         <div class="auth-card">
-          <img class="auth-logo" src="images/brand/instant-view-wordmark.svg" alt="Instant View">
+          <img class="auth-logo" src="images/brand/instant-view-wordmark.svg" alt="Instant View"><p class="demo-ribbon">Portfolio demo by Sabahat Atta &middot; not a real social network</p>
           ${signup ? `
-            <h2>Create your space and join conversations that feel like you.</h2>
-            <button class="alt-btn" type="button" id="altDemo">Preview with demo access</button>
-            <div class="or"><span></span>OR<span></span></div>
+            <h2>Create a local demo account</h2>
+            <button class="alt-btn" type="button" id="altDemo">Or use the ready-made demo account</button>
             <div id="authError" class="auth-error" role="alert"></div>
             <form id="authForm" novalidate>
-              <input id="signupEmail" required type="email" autocomplete="email" placeholder="Email" aria-label="Email">
-              <input id="signupName" required autocomplete="name" placeholder="Full Name" aria-label="Full name">
-              <input id="signupUsername" required autocomplete="username" placeholder="Username" aria-label="Username">
+              <input id="signupName" required autocomplete="name" placeholder="Display name" aria-label="Display name">
+              <input id="signupUsername" required autocomplete="username" placeholder="Demo username" aria-label="Demo username">
+              <input id="signupEmail" required type="email" autocomplete="email" placeholder="Any email (stays in this browser)" aria-label="Email">
               <div class="password-wrap"><input id="signupPassword" required minlength="6" type="password" autocomplete="new-password" placeholder="Password" aria-label="Password"><button type="button" id="signupPasswordToggle" class="password-toggle" aria-label="Show password">Show</button></div>
               <p class="terms">This standalone demo stores demo account data only in this browser. Do not use a real password.</p>
-              <button class="primary-btn full" type="submit">Sign up</button>
+              <button class="primary-btn full" type="submit">Create demo account</button>
             </form>` : forgot ? `
             ${icon('lock','forgot-lock')}
             <h2>Forgot your demo password?</h2>
@@ -732,24 +731,22 @@
               <input id="recoveryLogin" required autocomplete="username" placeholder="Email or Username" aria-label="Email or username">
               <button class="primary-btn full" type="submit">Check account</button>
             </form>
-            <div class="or"><span></span>OR<span></span></div>
-            <a class="strong-link" href="signup.html">Create new account</a>
+            <a class="strong-link" href="signup.html">Create a local demo account</a>
             <a class="back-login" href="index.html">Back to login</a>` : `
             <div id="authError" class="auth-error" role="alert"></div>
             <form id="authForm" novalidate>
-              <input id="loginUser" required type="text" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="Username or email" aria-label="Username or email" value="areeb.khan">
+              <input id="loginUser" required type="text" autocomplete="username" autocapitalize="none" spellcheck="false" placeholder="Demo username" aria-label="Demo username" value="areeb.khan">
               <div class="password-wrap"><input id="loginPassword" required type="password" autocomplete="current-password" placeholder="Password" aria-label="Password" value="demo123"><button type="button" id="loginPasswordToggle" class="password-toggle" aria-label="Show password">Show</button></div>
-              <button class="primary-btn full" type="submit">Log in</button>
+              <button class="primary-btn full" type="submit">Enter the demo</button>
             </form>
-            <div class="or"><span></span>OR<span></span></div>
-            <button class="alt-link" id="altDemo" type="button">Explore demo access</button>
-            <a class="forgot-link" href="forgot-password.html">Forgot password?</a>
+            <button class="alt-link" id="altDemo" type="button">Use the demo account</button>
+            <a class="forgot-link" href="forgot-password.html">Reset a demo password</a>
             <div class="demo-login-box"><span>Demo account</span><b>areeb.khan</b><small>Password: demo123</small></div>`}
         </div>
-        ${forgot ? '' : `<div class="auth-card switch-card">${signup ? 'Have an account?' : 'Don’t have an account?'} <a href="${signup ? 'index.html' : 'signup.html'}">${signup ? 'Log in' : 'Sign up'}</a></div>`}
+        ${forgot ? '' : `<p class="switch-line">${signup ? 'Have a demo account?' : 'Want your own test profile?'} <a href="${signup ? 'index.html' : 'signup.html'}">${signup ? 'Sign in' : 'Create a local demo account'}</a></p>`}
         <p class="terms" style="text-align:center">Portfolio demo by Sabahat Atta. Not a real social network: do not use a real password.</p>
       </section>
-    </main><footer class="auth-footer"><div><span>Instant View</span><span>About</span><span>Community</span><span>Creators</span><span>Safety</span><span>Privacy</span><span>Help</span></div><div><span>English</span><span>© 2026 Instant View demo</span></div></footer><div id="toast" class="toast"></div>`;
+    </main><footer class="auth-footer"><div><a href="https://sabahatatta200.github.io/Portfolio/">Portfolio</a><a href="https://github.com/sabahatatta200/InstantView">Source code</a></div><div><span>© 2026 Instant View, a portfolio demo by Sabahat Atta</span></div></footer><div id="toast" class="toast"></div>`;
 
     setPasswordVisibility($('#loginPasswordToggle'), $('#loginPassword'));
     setPasswordVisibility($('#signupPasswordToggle'), $('#signupPassword'));
