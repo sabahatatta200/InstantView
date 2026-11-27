@@ -1,6 +1,6 @@
 # Instant View — Standalone Social App Demo
 
-Instant View is an original responsive social-media front-end built with **HTML5, CSS3, and vanilla JavaScript**. It keeps the working social interactions from the earlier prototype but uses a completely different visual system, navigation placement, page hierarchy, terminology, and color palette so it does not present itself as an Instagram duplicate.
+Instant View is an original responsive social-media front-end built with **HTML5, CSS3, and vanilla JavaScript**. It keeps the working social interactions from the earlier prototype but uses a completely different visual system, navigation placement, page hierarchy, terminology, and color palette of its own.
 
 > **Demo safety:** Instant View is an original demo brand. Authentication is local to the browser. Do not enter real service credentials.
 
@@ -23,20 +23,20 @@ Password: demo123
 
 ## Original Instant View design system
 
-- Floating **top app bar** on desktop instead of a fixed Instagram-style left rail.
+- Floating **top app bar** on desktop.
 - Desktop navigation order: **Stream, Discover, Publish, Clips, Chat, Find, Alerts, My Space, Controls**.
 - Mobile uses a **floating dark dock** with a raised gradient Publish action.
 - Brand palette uses **violet, teal, navy, warm amber, and cool neutral surfaces**.
-- Home begins with a branded welcome panel and action buttons rather than opening directly into an Instagram-style feed.
+- Home begins with a branded welcome panel and action buttons.
 - “Stories” are presented as larger rectangular **Moments** cards instead of circular gradient rings.
 - Desktop Stream updates use an editorial **split-card layout**: media on the left and interaction/caption panel on the right.
-- Discover uses a mixed editorial board with topic chips instead of a standard Instagram Explore placement.
+- Discover uses a mixed editorial board with topic chips.
 - Clips appear as a multi-card studio on desktop and a vertical viewer on mobile.
 - Search and Alerts are centered workspaces rather than left-side drawers.
 - Chat is contained in a rounded workspace with a distinct active-conversation treatment.
 - Profile is a dashboard with rectangular avatar treatment, stat chips, rectangular collections, and a four-column desktop gallery.
 - Settings is renamed **Controls & preferences** and uses dedicated Account, Privacy, and Alerts sections.
-- Login uses a product-landing split layout rather than an Instagram login page arrangement.
+- Login uses a product-landing split layout.
 
 ## Main pages
 
@@ -84,4 +84,4 @@ All sample avatars, images, Story/Moment media, videos, favicon, and the Instant
 
 ## Notes
 
-This project is a standalone educational/portfolio demo and is not affiliated with Instagram, Meta, or any other social platform.
+This project is a standalone educational/portfolio demo by Sabahat Atta. It is not a real social network.
